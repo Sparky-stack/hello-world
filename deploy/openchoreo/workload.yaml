@@ -12,7 +12,7 @@ spec:
     branch: main
     commit: "047975ed13f8407440fd983ac7fd257618d644e5"
   container:
-    image: harbor.openchoreo.localhost:9443/apps/demo/hello-world:047975e@sha256:675dfabe68343241daa11576b2e6c484a73463553dd91479dbccdcd6e19fbe85
+    image: harbor.openchoreo.localhost:9443/apps/demo/hello-world:047975e@sha256:dded1c774fce39296b3b1ce4743cbdd2c74e5ae6dd945e4ac26e5c86549a38a3
     env:
       - key: GREETING
         value: hello
